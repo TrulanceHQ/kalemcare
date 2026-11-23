@@ -4,8 +4,8 @@
  */
 
 export const contact = {
-  phoneDisplay: "(437) 460-8142",
-  phoneHref: "tel:+14374608142",
+  phoneDisplay: "(437) 545-8142",
+  phoneHref: "tel:+14375458142",
   email: "hello@kalemcare.com",
   careersEmail: "careers@kalemcare.com",
   website: "kalemcare.com",
