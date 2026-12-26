@@ -14,7 +14,7 @@ export const seo = {
   title: "KALEM Home Care Services · Non-Medical Home Care",
   /** Shown under the link in Google (aim for 140–160 characters). */
   description:
-    "Compassionate, reliable non-medical home care for families: companionship, personal support, meal and home help, respite and flexible care. Call (437) 460-8142.",
+    "Compassionate, reliable non-medical home care for families: companionship, personal support, meal and home help, respite and flexible care. Call (437) 545-8142.",
   /** Shorter line for link previews on WhatsApp, LinkedIn, Facebook and X. */
   shareDescription: `${headline} Compassionate, reliable non-medical home care for families.`,
   keywords: [
@@ -51,13 +51,13 @@ export function structuredData() {
     image: `${siteUrl}/opengraph-image.png`,
     description: seo.description,
     slogan: headline,
-    telephone: "+1-437-460-8142",
+    telephone: "+1-437-545-8142",
     email: contact.email,
     contactPoint: [
       {
         "@type": "ContactPoint",
         contactType: "customer service",
-        telephone: "+1-437-460-8142",
+        telephone: "+1-437-545-8142",
         email: contact.email,
         availableLanguage: ["English"],
       },
